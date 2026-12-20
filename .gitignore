@@ -1,6 +1,29 @@
+# ChromaDB vector store
+chroma_db/
+
+# Seed and generated databases
 trustdesk_seed.db
 *.sqlite
 *.sqlite3
-__pycache__/
-.DS_Store
+*.db
 
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Python cache and tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS files
+.DS_Store
+Thumbs.db

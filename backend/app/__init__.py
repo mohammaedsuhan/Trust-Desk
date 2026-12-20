@@ -1,0 +1,1 @@
+"""TrustDesk FastAPI application package."""
